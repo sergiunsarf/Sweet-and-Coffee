@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<!-- Aquí estamos especificando el tipo de documento -->
+
+<html lang="es">
+  <!-- agregué "es" para indicarle los navegadores que el contenido está en español. -->
+
+  <head>
+    <!-- <head> contiene metadatos y recursos que el navegador
+    carga antes de pintar la página. No es contenido visible. -->
+
+    <meta charset="utf-8" />
+    <!-- Me ayudaa colocar tildes, ñ y símbolos sin problemas. -->
+
+    <link rel="icon" href="%PUBLIC_URL%/icons/icon-192.png" />
+    <!-- Aquí está el icono de la pestaña. -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Hace que la página sea responsive -->
+
+    <meta name="theme-color" content="#175228" />
+    <meta
+      name="description"
+      content="Landing corporativa de una cafetería (PWA), con información, ubicaciones y recompensas."
+    />
+
+    <!-- Tipografía -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Cuando generé el código con IA por defecto medio otros colores, reemplacé
+      esos colores por otros más parecidos al de la marca -->
+
+    <!-- Configuración de Tailwind en tiempo de ejecución:
+         extendemos la paleta, la sombra y la fuente por defecto.
+         Nota: fijé brand-700 y brand-800 al color de marca #175228. -->
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Inter", "ui-sans-serif", "system-ui", "sans-serif"],
+            },
+            colors: {
+              brand: {
+                50: "#eef6f0",
+                100: "#d9eee0",
+                200: "#b9e0c5",
+                300: "#8ccd9f",
+                400: "#5bb77a",
+                500: "#3a9b5f",
+                600: "#2a7d4b",
+                700: "#175228",
+                800: "#175228",
+                900: "#0f3a1b",
+              },
+              coffee: {
+                50: "#f6f1ee",
+                100: "#eaddd6",
+                300: "#c9a48e",
+                600: "#7b4a2e",
+                800: "#4a2c1a",
+              },
+              bronze: "#cd7f32",
+              silver: "#c0c0c0",
+              gold: "#d4af37",
+            },
+            boxShadow: { soft: "0 10px 25px -10px rgba(0,0,0,.25)" },
+          },
+        },
+      };
+    </script>
+
+    <!-- PWA -->
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.webmanifest" />
+    <title>Sweet & Coffee — Landing PWA</title>
+  </head>
+  <body class="bg-white text-slate-800 font-sans">
+    <noscript>Necesitas habilitar JavaScript para ejecutar esta app.</noscript>
+    <div id="root"></div>
+  </body>
+</html>
